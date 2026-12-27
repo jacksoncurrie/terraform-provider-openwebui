@@ -3,8 +3,8 @@ package provider
 import (
 	"testing"
 
-	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 	"github.com/hashicorp/terraform-plugin-framework/types"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 func TestLDAPConfigModelRoundTrip(t *testing.T) {
