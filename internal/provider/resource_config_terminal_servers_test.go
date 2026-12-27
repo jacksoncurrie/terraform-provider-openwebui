@@ -16,7 +16,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/types"
 	tfresource "github.com/hashicorp/terraform-plugin-testing/helper/resource"
 
-	"github.com/docktape/terraform-provider-openwebui/internal/client"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 func terminalHCL(attrs string) string {

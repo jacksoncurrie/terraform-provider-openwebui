@@ -20,7 +20,7 @@ import (
 	tfresource "github.com/hashicorp/terraform-plugin-testing/helper/resource"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 
-	"github.com/docktape/terraform-provider-openwebui/internal/client"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 func webSearchHCL(attrs string) string {

@@ -6,8 +6,13 @@ groups, tools, skills, pipelines, functions, files, model connections, and
 admin-level configuration (authentication, retrieval and web search, images,
 audio, tasks, and more) in any Open WebUI deployment.
 
-- **Provider address:** `registry.terraform.io/docktape/openwebui`
-- **Module path:** `github.com/docktape/terraform-provider-openwebui`
+- **Provider address:** `registry.terraform.io/jacksoncurrie/openwebui`
+- **Module path:** `github.com/jacksoncurrie/terraform-provider-openwebui`
+
+This is an independently maintained fork of
+[Docktape's Terraform provider](https://github.com/docktape/terraform-provider-openwebui).
+See [COMPATIBILITY.md](COMPATIBILITY.md) for the provider versioning and
+Open WebUI support policy, including migration from `docktape/openwebui`.
 
 ## Compatibility
 
@@ -27,8 +32,8 @@ descriptions, so the provider keeps working against v0.11.0.
 terraform {
   required_providers {
     openwebui = {
-      source  = "docktape/openwebui"
-      version = "~> 1.0"
+      source  = "jacksoncurrie/openwebui"
+      version = "~> 2.0"
     }
   }
 }

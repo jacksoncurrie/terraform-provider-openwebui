@@ -3,7 +3,7 @@ package provider
 import (
 	"testing"
 
-	"github.com/docktape/terraform-provider-openwebui/internal/client"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 func TestSubagentsConfigFormModelRoundTrip(t *testing.T) {

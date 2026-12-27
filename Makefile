@@ -15,7 +15,7 @@ BIN      ?= terraform-provider-openwebui$(BIN_EXT)
 GO       ?= go
 BIN_DIR  ?= $(CURDIR)/bin
 VERSION  ?= 0.0.0-dev
-LDFLAGS  ?= -X github.com/docktape/terraform-provider-openwebui/internal/provider.Version=$(VERSION)
+LDFLAGS  ?= -X github.com/jacksoncurrie/terraform-provider-openwebui/internal/provider.Version=$(VERSION)
 
 build:
 	$(GO) build -ldflags "$(LDFLAGS)" -o $(BIN_DIR)/$(BIN)
