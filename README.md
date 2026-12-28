@@ -16,15 +16,41 @@ Open WebUI support policy, including migration from `docktape/openwebui`.
 
 ## Compatibility
 
-| Component      | Requirement                                             |
-| -------------- | ------------------------------------------------------- |
-| Terraform      | 1.6 or newer                                            |
-| Open WebUI     | v0.11.0 – v0.12.0                                       |
-| Go             | 1.25+ (only required to build the provider)             |
+| Component  | Requirement                                                    |
+| ---------- | -------------------------------------------------------------- |
+| Terraform  | 1.6 or newer                                                   |
+| Open WebUI | Latest stable minor and previous stable minor; see the matrix |
+| Go         | 1.25+ (only required to build the provider)                    |
 
-Attributes that need a newer Open WebUI than v0.11.0 (added in a later patch
-release or in v0.12.0) are marked optional and noted in their schema
-descriptions, so the provider keeps working against v0.11.0.
+Only Open WebUI versions exercised by the live acceptance suite are advertised
+as tested. Older versions may work but receive no compatibility guarantee.
+
+| Provider release            | Open WebUI versions verified by acceptance CI |
+| --------------------------- | --------------------------------------------- |
+| v2.0.0 (not yet released)   | 0.14.x validation in progress                 |
+
+Every published release will list its exact tested Open WebUI versions here
+and in its GitHub release notes. The provider's own version follows SemVer and
+is intentionally independent of Open WebUI's version numbers. See
+[COMPATIBILITY.md](COMPATIBILITY.md) for the support and state-upgrade policy.
+
+### Staying on an older Open WebUI version
+
+Keep using the newest provider release whose notes name your Open WebUI
+version, and pin that provider version. You can keep that tested pairing for as
+long as it meets your needs, but do not update the provider until a newer
+release lists your server version. Compatibility with an old pairing does not
+imply that new fixes will be backported to it.
+
+```hcl
+openwebui = {
+  source = "jacksoncurrie/openwebui"
+
+  # Example for the planned initial release. Use a published release whose
+  # notes name your exact Open WebUI version.
+  version = "2.0.0"
+}
+```
 
 ## Provider Configuration
 
