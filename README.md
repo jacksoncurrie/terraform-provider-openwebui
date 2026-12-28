@@ -11,8 +11,14 @@ audio, tasks, and more) in any Open WebUI deployment.
 
 This is an independently maintained fork of
 [Docktape's Terraform provider](https://github.com/docktape/terraform-provider-openwebui).
-See [COMPATIBILITY.md](COMPATIBILITY.md) for the provider versioning and
-Open WebUI support policy, including migration from `docktape/openwebui`.
+Many thanks to Docktape and the original contributors for doing the heavy
+lifting: they built the provider, its resource coverage, and the testing and
+release foundation on which this fork stands.
+
+Our goal is to support more Open WebUI features and keep the provider tested
+and current as new Open WebUI versions are released. See
+[COMPATIBILITY.md](COMPATIBILITY.md) for the provider versioning and Open WebUI
+support policy, including migration from `docktape/openwebui`.
 
 ## Compatibility
 
