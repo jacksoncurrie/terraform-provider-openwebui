@@ -4,10 +4,10 @@ import (
 	"context"
 	"testing"
 
-	"github.com/docktape/terraform-provider-openwebui/internal/client"
 	"github.com/hashicorp/terraform-plugin-framework/attr"
 	"github.com/hashicorp/terraform-plugin-framework/diag"
 	"github.com/hashicorp/terraform-plugin-framework/types"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 func TestEvaluationArenaConfigModelRoundTrip(t *testing.T) {

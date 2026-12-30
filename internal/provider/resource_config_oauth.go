@@ -15,7 +15,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/schema/validator"
 	"github.com/hashicorp/terraform-plugin-framework/types"
 
-	"github.com/docktape/terraform-provider-openwebui/internal/client"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 var _ resource.Resource = &oauthConfigResource{}

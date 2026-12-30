@@ -12,7 +12,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/types"
 	"github.com/hashicorp/terraform-plugin-framework/types/basetypes"
 
-	"github.com/docktape/terraform-provider-openwebui/internal/client"
+	"github.com/jacksoncurrie/terraform-provider-openwebui/internal/client"
 )
 
 func audioHCL(attrs string) string {

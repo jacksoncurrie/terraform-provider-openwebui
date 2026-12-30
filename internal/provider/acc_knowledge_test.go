@@ -56,11 +56,10 @@ func TestAccKnowledgeResource(t *testing.T) {
 // plugin-testing registers ProtoV6ProviderFactories under
 // registry.terraform.io/hashicorp/<name> unless TF_ACC_PROVIDER_NAMESPACE is
 // set, while step 1 stores the state under registry.terraform.io/docktape/openwebui.
-// Terraform happens to re-attribute that state to the hashicorp address, but the
-// test sets the namespace so that both steps use the shipped provider address
-// and do not depend on that. (Without it, a plan-only step 2 passed while the
-// same step 2 at the docktape address failed reading the not-yet-upgraded
-// state, so the address changes what the test exercises.)
+// Set the namespace so step 2 uses that same source address and exercises the
+// schema upgrade rather than provider-source replacement. Without it, a
+// plan-only step 2 passed while the same step 2 at the docktape address failed
+// reading the not-yet-upgraded state.
 func TestAccKnowledgeResource_UpgradeFrom1x(t *testing.T) {
 	t.Setenv("TF_ACC_PROVIDER_NAMESPACE", "docktape")
 	name := acctest.RandomWithPrefix("tf-acc-knowledge-upgrade")

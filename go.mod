@@ -1,4 +1,4 @@
-module github.com/docktape/terraform-provider-openwebui
+module github.com/jacksoncurrie/terraform-provider-openwebui
 
 go 1.25.8
 
